@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Алексей Федоренко — Разработчик игр и геймдизайнер</title>
+  <meta name="description" content="Портфолио и резюме Алексея Федоренко — разработчик HTML5-игр (Construct 3, JavaScript) и геймдизайнер. Проекты, навыки, контакты." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============ ШАПКА / НАВИГАЦИЯ ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo">АФ<span>.</span></a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Основная навигация">
+        <a href="#hero" class="nav__link is-active" data-en="Resume">Резюме</a>
+        <a href="#portfolio" class="nav__link" data-en="Portfolio">Портфолио</a>
+        <a href="#contacts" class="nav__link" data-en="Contacts">Контакты</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
+              <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+              <line x1="4.9" y1="4.9" x2="7" y2="7"/><line x1="17" y1="17" x2="19.1" y2="19.1"/>
+              <line x1="19.1" y1="4.9" x2="17" y2="7"/><line x1="7" y1="17" x2="4.9" y2="19.1"/>
+            </g>
+          </svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ 1. РЕЗЮМЕ / HERO ============ -->
+    <section class="hero section" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__photo">
+          <img src="assets/img/avatar.jpg" alt="Алексей Федоренко" />
+        </div>
+
+        <div class="hero__body">
+          <p class="hero__eyebrow" data-en="Hi, I'm">Привет, я</p>
+          <h1 class="hero__name" data-en="Alexey Fedorenko">Алексей Федоренко</h1>
+          <p class="hero__role" data-en="Game Developer · Game Designer">Разработчик игр · Геймдизайнер</p>
+          <p class="hero__lead" data-en="I build games in JavaScript (Construct 3, Phaser, Pixi.js) and own the game design: mechanics, balance, narrative. I also do frontend development in Vue.js and backend in Node.js (Express.js). I enjoy non-trivial problems and see things through. Based in Moscow, working remotely.">
+            Разрабатываю игры на JavaScript (Construct 3, Phaser, Pixi.js) и отвечаю за геймдизайн:
+            механики, баланс, нарратив. Также занимаюсь frontend-разработкой на Vue.js
+            и backend на Node.js (Express.js). Люблю нетривиальные задачи и довожу дело до конца.
+            Москва, работаю удалённо.
+          </p>
+
+          <!-- Быстрые контакты в шапке резюме -->
+          <div class="hero__quick">
+            <a class="btn btn--primary" href="#contacts" data-en="Get in touch">Связаться</a>
+            <a class="btn btn--ghost" href="assets/files/cv.pdf" download="Alexey_Fedorenko_CV.pdf" data-en="Download CV">Скачать резюме</a>
+          </div>
+
+          <ul class="hero__links">
+            <li><a href="mailto:alexeyfedorenko21@mail.ru">alexeyfedorenko21@mail.ru</a></li>
+            <li><a href="mailto:alexeyfedorenko2110@gmail.com">alexeyfedorenko2110@gmail.com</a></li>
+            <li><a href="https://t.me/alessiof21" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://github.com/alessiof21" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="tel:+79130344670">+7 913 034-46-70</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Навыки -->
+      <div class="container">
+        <div class="skills">
+          <h2 class="skills__title" data-en="Hard skills">Технические навыки</h2>
+          <div class="skills__grid">
+            <div class="skill-group">
+              <h3 data-en="Game development">Разработка игр</h3>
+              <ul class="chips">
+                <li>Construct 3</li><li>JavaScript</li><li>Phaser</li><li>Pixi.js</li><li>Three.js</li><li>HTML5</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-en="Game design">Геймдизайн</h3>
+              <ul class="chips">
+                <li data-en="Game mechanics">Игровые механики</li><li data-en="Balance">Баланс</li><li data-en="Narrative">Нарратив</li><li data-en="Prototyping">Прототипирование</li><li data-en="Documentation">Документация</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-en="Web development">Веб-разработка</h3>
+              <ul class="chips">
+                <li>Vue.js 3</li><li>Vuex</li><li>Composition API</li><li>TypeScript</li><li>SASS/SCSS</li><li>CSS</li><li>Node.js</li><li>Express.js</li><li>REST API</li><li>PostgreSQL</li><li>SQLite3</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-en="Tools & other">Инструменты и прочее</h3>
+              <ul class="chips">
+                <li>Git</li><li>GitHub</li><li>Docker</li><li>Figma</li><li>Electron.js</li><li>Rust</li><li>Claude</li><li>Higgsfield</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Гибкие навыки (soft skills) -->
+      <div class="container">
+        <div class="skills">
+          <h2 class="skills__title" data-en="Soft skills">Гибкие навыки</h2>
+          <ul class="chips">
+            <li data-en="Client communication and working to a brief (spec)">Коммуникация с заказчиком и работа по ТЗ</li>
+            <li data-en="Making UX/UI decisions independently">Самостоятельное принятие решений по UX/UI</li>
+            <li data-en="Working to tight deadlines (release projects)">Работа в жёстких дедлайнах (релизные проекты)</li>
+            <li data-en="Resilience under pressure (handling feedback from thousands of users)">Стрессоустойчивость (работа с обратной связью от тысяч пользователей)</li>
+            <li data-en="Quickly switching between technologies and engines">Быстрое переключение между технологиями и движками</li>
+            <li data-en="Teamwork (cross-functional work with backend, designers, managers) and the ability to run a project solo">Работа в команде (кросс-функциональное взаимодействие с бэкендом, дизайнерами, менеджерами) и способность вести проект соло</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Опыт работы -->
+      <div class="container">
+        <div class="skills">
+          <h2 class="skills__title" data-en="Experience">Опыт работы</h2>
+          <div class="edu">
+            <div class="edu__item">
+              <span class="edu__period" data-en="Oct 2024 — present">Окт. 2024 — н. в.</span>
+              <div>
+                <h3 class="edu__title" data-en="Cube Solutions — HTML5 Game Developer, Game Designer">ООО «Куб Солюшенс» — Разработчик HTML5-игр, геймдизайнер</h3>
+                <p class="edu__meta" data-en="Developing and integrating game logic and mechanics, frontend development, wiring up the backend connection, and writing game-design documentation. Among the projects — gamified promos for Beeline and Magnit.">Разработка и внедрение игровой логики и механик, frontend-разработка, настройка связи с backend, написание геймдизайнерской документации. Среди проектов — геймифицированные акции для Билайна и Магнита.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Образование -->
+      <div class="container">
+        <div class="skills">
+          <h2 class="skills__title" data-en="Education & languages">Образование и языки</h2>
+          <div class="edu">
+            <div class="edu__item">
+              <span class="edu__period">2021 — 2025</span>
+              <div>
+                <h3 class="edu__title" data-en="N. D. Zelinsky Institute of Organic Chemistry, RAS">Институт органической химии РАН им. Н. Д. Зелинского</h3>
+                <p class="edu__meta" data-en="PhD studies · dissertation defended on 10 December 2025">Аспирантура · защита кандидатской диссертации 10 декабря 2025 года</p>
+              </div>
+            </div>
+            <div class="edu__item">
+              <span class="edu__period">2015 — 2021</span>
+              <div>
+                <h3 class="edu__title" data-en="Faculty of Chemistry, Lomonosov Moscow State University">Химический факультет МГУ им. М. В. Ломоносова</h3>
+                <p class="edu__meta" data-en="Specialist / Master's degree · with honours (red diploma)">Высшее образование · красный диплом</p>
+              </div>
+            </div>
+            <div class="edu__item">
+              <span class="edu__period" data-en="2024 — present">2024 — н. в.</span>
+              <div>
+                <h3 class="edu__title" data-en="IThub College — frontend development">Колледж IThub — frontend-разработка</h3>
+                <p class="edu__meta" data-en="Vocational education">Среднее специальное образование</p>
+              </div>
+            </div>
+            <div class="edu__item">
+              <span class="edu__period" data-en="Courses">Курсы</span>
+              <div>
+                <h3 class="edu__title" data-en="Stepik & Coursera">Stepik и Coursera</h3>
+                <p class="edu__meta">HTML, CSS, JavaScript, TypeScript, Node.js, SQL</p>
+              </div>
+            </div>
+            <div class="edu__item">
+              <span class="edu__period" data-en="Languages">Языки</span>
+              <div>
+                <h3 class="edu__title" data-en="Russian — native · English — B1">Русский — родной · Английский — B1</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. ПОРТФОЛИО ============ -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="02 — work">02 — работы</p>
+          <h2 class="section__title" data-en="Portfolio">Портфолио</h2>
+          <p class="section__desc" data-en="Games and commercial projects I've worked on, and my role in each.">Игры и коммерческие проекты, над которыми я работал, и моя роль в каждом.</p>
+        </header>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Released">Релиз</span>
+              <img src="assets/img/ommipn.png" alt="Ещё одно убийство в «Гнезде Фазана»" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title" data-en="Yet Another Murder at the “Pheasant's Nest”">Ещё одно убийство в «Гнезде Фазана»</h3>
+              <p class="project__desc" data-en="A detective visual novel with point-and-click elements, based on Anton Lapenko's universe: investigating a double murder in a 1912 hotel through interrogations and puzzles. A CARAVAN GAMES project, made together with my wife. Published online.">
+                Детективная визуальная новелла с элементами point-and-click по мотивам вселенной Антона
+                Лапенко: расследование двойного убийства в отеле 1912 года через допросы и головоломки.
+                Проект студии CARAVAN GAMES, сделали вместе с супругой. Размещена в интернете
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; game designer and programmer. Built a custom interpreter system in Construct 3: story txt-files with commands are turned into the right sequence of methods during play. Made a logging system to collect testers' feedback."><strong>Моя роль:</strong> геймдизайнер и программист. Реализовал в Construct 3
+                собственную систему-интерпретатор: сюжетные txt-файлы с командами превращаются в нужную
+                последовательность методов во время прохождения. Сделал систему логирования для сбора отзывов тестеров.</p>
+              <ul class="chips chips--sm">
+                <li>Construct 3</li><li>JavaScript</li><li>HTML5</li><li data-en="Game design">Геймдизайн</li><li data-en="Narrative">Нарратив</li>
+              </ul>
+              <div class="project__links">
+                <a href="http://caravan-inc.ru/" target="_blank" rel="noopener" data-en="Play ↗">Играть ↗</a>
+                <a href="https://www.youtube.com/watch?v=6gYLi085zeA" target="_blank" rel="noopener" data-en="Trailer ↗">Трейлер ↗</a>
+                <a href="https://disk.yandex.ru/i/zKdGVli8O089Qg" target="_blank" rel="noopener" data-en="Design doc ↗">Дизайн-документ ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Beta">Бета</span>
+              <img src="assets/img/gc.png" alt="Grand Closure" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Grand Closure</h3>
+              <p class="project__desc" data-en="An RPG strategy. A CARAVAN GAMES project, developed together with my wife. The beta was presented at the prototype.indie community pitch and at the Ran(DEV)u digital-art festival in Saint Petersburg (2023).">
+                RPG-стратегия. Проект студии CARAVAN GAMES, разрабатываем вместе с супругой. Бета-версию представляли на питчинге сообщества
+                prototype.indie и на фестивале цифрового искусства Ран(DEV)у в Санкт-Петербурге (2023).
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; game designer and programmer — designing mechanics and balance, implementation in Construct 3."><strong>Моя роль:</strong> геймдизайнер и программист, разрабатываю механики, баланс,
+                программная реализация на Construct 3.</p>
+              <ul class="chips chips--sm">
+                <li>Construct 3</li><li>JavaScript</li><li>RPG</li><li data-en="Strategy">Стратегия</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://disk.yandex.ru/i/AouJ1E0tv6HVfQ" target="_blank" rel="noopener" data-en="Gameplay ↗">Геймплей ↗</a>
+                <a href="https://www.youtube.com/watch?v=ufetL10NN-k" target="_blank" rel="noopener" data-en="Trailer ↗">Трейлер ↗</a>
+                <a href="https://disk.yandex.ru/i/iWCNgzzTQWv2pA" target="_blank" rel="noopener" data-en="Pitch deck ↗">Презентация ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Alpha">Альфа</span>
+              <img src="assets/img/happy-ticket.png" alt="Счастливый билет" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title" data-en="“Happy Ticket”">«Счастливый билет»</h3>
+              <p class="project__desc" data-en="A turn-based economic strategy about building a railway — a project by the “ObRaz CARAVAN” team (CARAVAN GAMES studio) for the Big Economic Game Jam, where we reached the finals. The player inherits a railway company, explores the map, builds routes, works with bonds and the stock exchange, and reacts to economic events. An educational project for teenagers built around a prototype of a real economic model. The game is in alpha and still in progress.">
+                Пошаговая экономическая стратегия о строительстве железной дороги —
+                проект команды «ОбРаз CARAVAN» (студия CARAVAN GAMES) для Большого экономического геймджема, вышли в финал.
+                Игрок наследует ж/д-компанию, исследует карту, строит маршруты, работает с облигациями
+                и биржей и реагирует на экономические события. Образовательный проект для подростков
+                с прототипом реальной экономической модели. Игра в альфе, дорабатывается.
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; game designer — balance and mechanics design. Fullstack programmer — implementing mechanics in Construct 3 and writing the backend in Express.js."><strong>Моя роль:</strong> геймдизайнер: разработка баланса и механик. Фулстэк-программист: реализация механик на Construct 3 и написание бэкенда на Express.js</p>
+              <ul class="chips chips--sm">
+                <li>Construct 3</li><li>JavaScript</li><li>HTML5</li><li data-en="Economic strategy">Экономическая стратегия</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://disk.yandex.ru/i/slidePRptOwzMw" target="_blank" rel="noopener" data-en="Design doc ↗">Дизайн-документ ↗</a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Released">Релиз</span>
+              <img src="assets/img/puzzle.png" alt="Головоломка «Замок по Лойду»" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title" data-en="“Loyd's Castle” puzzle">Головоломка «Замок по Лойду»</h3>
+              <p class="project__desc" data-en="A small puzzle project, “Loyd's Castle”, made in a computer-themed style for an IT company's corporate event as a freelance job. Successfully tested and launched at an event with 100+ participants.">
+                Мини-проект головоломки «Замок по Лойду», выполненный в компьютерной стилистике для корпоратива it-компании на фрилансе. Проект успешно протестирован и запущен на мероприятии с 100+ участниками.
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; game designer — concept and puzzle mechanics; adapted the chaining and encryption mechanic for a developer audience. Programmer — implementing all game logic and building the desktop build."><strong>Моя роль:</strong> геймдизайнер: разработка концепции и механики головоломки, адаптировал механику цепочек и шифрования под аудиторию разработчиков. Программист: реализация всей игровой логики и сборка билда под desktop</p>
+              <ul class="chips chips--sm">
+                <li>Phaser</li><li>JavaScript</li><li>HTML5</li><li data-en="Puzzle">Головоломка</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://disk.yandex.ru/i/y7kS_67UYFxNQA" target="_blank" rel="noopener" data-en="Gameplay ↗">Геймплей ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Released">Релиз</span>
+              <img src="assets/img/parallelepiped.png" alt="Головоломка «Параллелепипед»" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title" data-en="“Parallelepiped” puzzle">Головоломка «Параллелепипед»</h3>
+              <p class="project__desc" data-en="A small puzzle project, “Parallelepiped”, inspired by the original game Bloxorz. Unlike the original, this project is made entirely in 3D.">
+                Мини-проект головоломки «Параллелепипед», вдохновленный оригинальной игрой bloxorz. В отличии от оригинальной игры проект полностью сделан в 3d
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; game designer — concept, puzzle mechanics and documentation. Programmer — full 3D logic for moving and rotating the block in Three.js, plus falling physics and collisions with platforms (Raycaster, Box3)."><strong>Моя роль:</strong> геймдизайнер: разработка концепции и механики головоломки, написание документации. Программист: реализация полной 3D-логики перемещения и вращения параллелепипеда на Three.js. Написание физики падения и коллизий с платформами (Raycaster, Box3)</p>
+              <ul class="chips chips--sm">
+                <li>Three.js</li><li>JavaScript</li><li>HTML5</li><li data-en="Puzzle">Головоломка</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://disk.yandex.ru/i/HYMZ-9dp-brn4g" target="_blank" rel="noopener" data-en="Gameplay ↗">Геймплей ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Live">Действующий</span>
+              <img src="assets/img/bonus.png" alt="«Бонусный движ»" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title" data-en="«Бонусный движ»">«Бонусный движ»</h3>
+              <p class="project__desc" data-en="An interactive gamified promo for the mobile operator Beeline, where users roll virtual dice, move across a game board (a maze) and open cells with prizes.">
+                интерактивная геймифицированная акция от оператора связи Билайн, в которой пользователи бросают виртуальные кубики, передвигаются по игровому полю (лабиринту) и открывают клетки с призами
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; programmer — built the responsive UI, implemented animations and transitions, ensured cross-browser and mobile compatibility, connected to the backend via REST API (auth, rewards, tasks and progress), and provided ongoing project support."><strong>Моя роль:</strong> программист: сверстал адаптивный UI, реализовал анимации и переходы, обеспечил кросс-браузерную и мобильную совместимость, связал с бэкендом через REST API (авторизация, получение наград, заданий и прогресса), поддержка проекта</p>
+              <ul class="chips chips--sm">
+                <li>Construct 3</li><li>JavaScript</li><li>HTML5</li><li data-en="Promo game">Промо-игра</li><li>REST API</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://beeline-orange.accelera.ai/" target="_blank" rel="noopener" data-en="Play ↗">Играть ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__thumb">
+              <span class="project__badge" data-en="Completed project">Завершённый проект</span>
+              <img src="assets/img/magnit.png" alt="«Хит На Грилле»" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title" data-en="«Хит На Грилле»">«Хит На Грилле»</h3>
+              <p class="project__desc" data-en="A completed, released project. A gamified promo for the “Magnit” retail chain with a level system (1–60), daily attempts and prize draws.">
+                завершенный релизный проект. Геймифицированная акция для сети «Магнит» с системой уровней (1–60), ежедневными попытками и розыгрышем призов
+              </p>
+              <p class="project__role" data-en="&lt;strong&gt;My role:&lt;/strong&gt; programmer — built the UI (including onboarding), implemented a Fruit Ninja-style mechanic (swiping objects), animations, and API integration (auth, rewards, progress)."><strong>Моя роль:</strong> программист: сверстал UI (включая онбординг), реализовал механику Fruit Ninja (свайпы по объектам), анимации, интеграцию с API (авторизация, награды, прогресс)</p>
+              <ul class="chips chips--sm">
+                <li>Construct 3</li><li>JavaScript</li><li>HTML5</li><li data-en="Promo game">Промо-игра</li><li>REST API</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://rutube.ru/video/d3f06c8e95c27015a6124a546628708e/" target="_blank" rel="noopener" data-en="Gameplay ↗">Геймплей ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. КОНТАКТЫ ============ -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="03 — contact">03 — связь</p>
+          <h2 class="section__title" data-en="Contacts">Контакты</h2>
+          <p class="section__desc" data-en="Open to offers. Reach out however suits you.">Открыт к предложениям. Пиши удобным способом.</p>
+        </header>
+
+        <div class="contacts__grid">
+          <div class="contact-card contact-card--emails">
+            <span class="contact-card__label">Email</span>
+            <a class="contact-card__value contact-card__value--email" href="mailto:alexeyfedorenko21@mail.ru">alexeyfedorenko21@mail.ru</a>
+            <a class="contact-card__value contact-card__value--email" href="mailto:alexeyfedorenko2110@gmail.com">alexeyfedorenko2110@gmail.com</a>
+          </div>
+          <a class="contact-card" href="https://t.me/alessiof21" target="_blank" rel="noopener">
+            <span class="contact-card__label">Telegram</span>
+            <span class="contact-card__value">@alessiof21</span>
+          </a>
+          <a class="contact-card" href="https://github.com/alessiof21" target="_blank" rel="noopener">
+            <span class="contact-card__label">GitHub</span>
+            <span class="contact-card__value">@alessiof21</span>
+          </a>
+          <a class="contact-card" href="tel:+79130344670">
+            <span class="contact-card__label" data-en="Phone · WhatsApp · Viber">Телефон · WhatsApp · Viber</span>
+            <span class="contact-card__value">+7 913 034-46-70</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> <span data-en="Alexey Fedorenko">Алексей Федоренко</span></span>
+      <a href="#hero" class="footer__top" data-en="Top ↑">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
