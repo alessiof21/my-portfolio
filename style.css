@@ -219,6 +219,9 @@ ul { list-style: none; }
 }
 .chips--sm li { padding: 4px 10px; font-size: 0.78rem; }
 
+/* Гибкие навыки — это фразы, а не теги: мягкие прямоугольники вместо «таблеток» */
+.skills > .chips li { border-radius: 12px; padding: 10px 16px; line-height: 1.45; }
+
 /* Образование */
 .edu { display: grid; gap: 14px; }
 .edu__item {
@@ -362,10 +365,12 @@ ul { list-style: none; }
     border-bottom: 1px solid var(--border);
     padding: 16px 20px 24px;
     transform: translateY(-120%);
-    transition: transform 0.28s ease;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.28s ease, visibility 0.28s ease;
     box-shadow: var(--shadow);
   }
-  .nav__links.is-open { transform: translateY(0); }
+  .nav__links.is-open { transform: translateY(0); visibility: visible; pointer-events: auto; }
   .nav__link { padding: 12px 14px; }
 
   .nav__burger { display: flex; }
