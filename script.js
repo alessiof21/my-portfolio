@@ -1,10 +1,27 @@
+// Сайт остаётся доступным, если браузер запрещает локальное хранилище.
+function readPreference(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function savePreference(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Выбор действует до перезагрузки страницы.
+  }
+}
+
 // ============ ПЕРЕКЛЮЧАТЕЛЬ ТЕМЫ ============
 (function () {
   const root = document.documentElement;
   const toggle = document.getElementById('themeToggle');
 
   // при первой загрузке: сохранённая тема -> системная тема -> светлая
-  const saved = localStorage.getItem('theme');
+  const saved = readPreference('theme');
   const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   const initial = saved || (prefersDark ? 'dark' : 'light');
   root.setAttribute('data-theme', initial);
@@ -12,7 +29,7 @@
   toggle.addEventListener('click', function () {
     const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
+    savePreference('theme', next);
   });
 })();
 
@@ -49,16 +66,85 @@
   });
 })();
 
+// ============ ПОДРОБНОСТИ ПРОЕКТА ============
+(function () {
+  const dialog = document.querySelector('.project-dialog');
+  if (typeof dialog.showModal !== 'function') return;
+
+  const grid = document.querySelector('.projects');
+  const heading = dialog.querySelector('h2');
+  const content = dialog.querySelector('.project-dialog__content');
+
+  function openProject(project) {
+    heading.textContent = project.querySelector('.project__title').textContent;
+    const preview = document.createElement('div');
+    const details = document.createElement('div');
+    const picture = project.querySelector('.project__thumb picture').cloneNode(true);
+    const source = picture.querySelector('source[sizes]');
+    if (source) source.sizes = '(max-width: 720px) 94vw, 441px';
+    const image = picture.querySelector('img');
+    image.loading = 'eager';
+    image.alt = '';
+    preview.append(picture, project.querySelector('.chips').cloneNode(true));
+    project.querySelectorAll('.project__desc, .project__role, .project__links, .project__availability')
+      .forEach(function (part) { details.appendChild(part.cloneNode(true)); });
+    content.replaceChildren(preview, details);
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+
+  // Кнопки создаются до инициализации переводов.
+  grid.querySelectorAll('.project').forEach(function (project, index) {
+    const body = project.querySelector('.project__body');
+    const title = project.querySelector('.project__title');
+    const actions = document.createElement('div');
+    const more = document.createElement('button');
+    title.id = 'projectTitle' + index;
+    more.id = 'projectMore' + index;
+    more.type = 'button';
+    more.className = 'project__more';
+    more.textContent = 'Подробнее';
+    more.dataset.en = 'Details';
+    more.setAttribute('aria-haspopup', 'dialog');
+    more.setAttribute('aria-labelledby', more.id + ' ' + title.id);
+    more.addEventListener('click', function () { openProject(project); });
+
+    actions.className = 'project__actions';
+    actions.appendChild(more);
+    const links = project.querySelector('.project__links');
+    if (links) actions.appendChild(links);
+    body.appendChild(actions);
+  });
+  grid.classList.add('projects--compact');
+
+  dialog.addEventListener('click', function (event) {
+    if (event.target === dialog) dialog.close();
+  });
+})();
+
 // ============ ПЕРЕКЛЮЧАТЕЛЬ ЯЗЫКА (RU / EN) ============
 (function () {
   const root = document.documentElement;
   const toggle = document.getElementById('langToggle');
+  const cv = document.getElementById('cvDownload');
   const nodes = document.querySelectorAll('[data-en]');
 
   const TITLES = {
     ru: 'Алексей Федоренко — Разработчик игр и геймдизайнер',
     en: 'Alexey Fedorenko — Game Developer & Game Designer',
   };
+
+  function initialLanguage() {
+    const saved = readPreference('lang');
+    if (saved === 'ru' || saved === 'en') return saved;
+
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+    for (const locale of languages) {
+      const language = locale?.toLowerCase().split('-')[0];
+      if (language === 'ru' || language === 'en') return language;
+    }
+    return 'en';
+  }
 
   // сохраняем исходный русский вариант каждого элемента один раз
   nodes.forEach(function (el) {
@@ -70,19 +156,53 @@
       el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.ru;
     });
     root.setAttribute('lang', lang);
+    cv.href = lang === 'en' ? 'assets/files/cv-en.pdf' : 'assets/files/cv.pdf';
+    cv.download = 'Alexey_Fedorenko_CV_' + lang.toUpperCase() + '.pdf';
+    toggle.setAttribute('aria-label', lang === 'en' ? 'Switch to Russian' : 'Переключить на английский');
+    document.getElementById('themeToggle').setAttribute('aria-label', lang === 'en' ? 'Toggle theme' : 'Переключить тему');
+    document.getElementById('navBurger').setAttribute('aria-label', lang === 'en' ? 'Menu' : 'Меню');
+    document.getElementById('navLinks').setAttribute('aria-label', lang === 'en' ? 'Main navigation' : 'Основная навигация');
     document.title = TITLES[lang] || TITLES.ru;
     // на кнопке показываем язык, на который переключимся
     toggle.textContent = lang === 'en' ? 'RU' : 'EN';
-    localStorage.setItem('lang', lang);
   }
 
-  const saved = localStorage.getItem('lang');
-  setLang(saved === 'en' ? 'en' : 'ru');
+  setLang(initialLanguage());
 
   toggle.addEventListener('click', function () {
     const next = root.getAttribute('lang') === 'en' ? 'ru' : 'en';
     setLang(next);
+    savePreference('lang', next);
   });
+})();
+
+// ============ ФИЛЬТРЫ ПРОЕКТОВ ============
+(function () {
+  const filters = document.querySelector('.project-filters');
+  const buttons = filters.querySelectorAll('[data-filter]');
+  const projects = Array.from(document.querySelectorAll('.projects .project'));
+
+  buttons.forEach(function (button) {
+    const category = button.dataset.filter;
+    function matches(project) {
+      return category === 'all' || project.dataset.category === category;
+    }
+
+    const count = document.createElement('span');
+    count.className = 'project-filters__count';
+    count.textContent = projects.filter(matches).length;
+    button.appendChild(count);
+
+    button.addEventListener('click', function () {
+      buttons.forEach(function (item) {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+      projects.forEach(function (project) {
+        project.hidden = !matches(project);
+      });
+    });
+  });
+  filters.hidden = false;
 })();
 
 // ============ МОБИЛЬНОЕ МЕНЮ ============
