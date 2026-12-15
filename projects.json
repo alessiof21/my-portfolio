@@ -1,0 +1,455 @@
+[
+  {
+    "title": {
+      "ru": "«Камень-ножницы-бумага»",
+      "en": "Rock Paper Scissors"
+    },
+    "category": "commercial",
+    "client": "Beeline",
+    "status": {
+      "ru": "Активен",
+      "en": "Live"
+    },
+    "image": {
+      "file": "rock_paper_scissors.png",
+      "width": 1312,
+      "height": 1016,
+      "ratio": "4:3"
+    },
+    "summary": {
+      "ru": "Онлайн-игра Билайна на выбывание. Четыре игрока соревнуются в реальном времени.",
+      "en": "A four-player elimination game for Beeline with real-time matches."
+    },
+    "description": {
+      "ru": "Онлайн-игра на выбывание для Билайна. Четыре игрока одновременно выбирают камень, ножницы или бумагу. Раунды идут по классическим правилам, пока не останется один победитель.",
+      "en": "An online elimination game for Beeline. Four players compete in real time under classic rock-paper-scissors rules until only one remains."
+    },
+    "role": {
+      "ru": "Разработал клиент игры на Construct 3. Реализовал синхронизацию через WebSocket и переподключение при обрыве связи. Спроектировал механики, рассчитал стоимость игры и дополнительной попытки, определил, как часто игроки могут получать её бесплатно.",
+      "en": "I built the entire client in Construct 3, synchronized game state over WebSocket and implemented reconnection after network interruptions. I designed the mechanics, priced each game and extra attempt, and set the interval for free attempts."
+    },
+    "tags": [
+      "Construct 3",
+      "WebSocket",
+      "PvP",
+      {
+        "ru": "Игровая экономика",
+        "en": "Game economy"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://knb-game.accelera.ai/",
+        "label": {
+          "ru": "Играть",
+          "en": "Play"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "ru": "«Новогодний календарь»",
+      "en": "New Year Calendar"
+    },
+    "category": "commercial",
+    "client": "Beeline",
+    "highlight": {
+      "value": 12,
+      "label": {
+        "ru": "мини-игр для адвент-календаря",
+        "en": "mini-games for the Advent calendar"
+      }
+    },
+    "status": {
+      "ru": "Активен",
+      "en": "Live"
+    },
+    "image": {
+      "file": "newyear_calendar.png",
+      "width": 1247,
+      "height": 982,
+      "ratio": "4:3"
+    },
+    "summary": {
+      "ru": "12 мини-игр с серверной проверкой результатов для 45-дневной акции Билайна.",
+      "en": "12 mini-games with server-side validation for Beeline’s 45-day campaign."
+    },
+    "description": {
+      "ru": "В течение 45 дней в адвент-календаре Билайна каждый день открывается мини-игра. В календаре 23 механики. Некоторые из них повторяются в новом оформлении.",
+      "en": "A new mini-game unlocks each day of Beeline’s 45-day Advent calendar. The games use 23 mechanics, some of which return with new artwork."
+    },
+    "role": {
+      "ru": "Придумал и реализовал 12 из 23 механик, включая айсшток, снежки и распутывание мишуры. Для каждой мини-игры написал клиент и серверный код на JavaScript для проверки действий игрока и расчёта результата. Помог составить расписание игр и связал интерфейс календаря с сервисом выдачи призов.",
+      "en": "I designed and implemented 12 of the 23 mechanics, including ice stock sport, snowball fights and a tinsel untangling puzzle. For each of my mini-games, I built the client and wrote server-side JavaScript to validate gameplay and calculate results. I helped plan the daily lineup and connected the calendar interface to the rewards service."
+    },
+    "tags": [
+      "Construct 3",
+      "Pixi.js",
+      "Phaser",
+      "Vanilla JS",
+      "JavaScript",
+      {
+        "ru": "Антифрод",
+        "en": "Fraud prevention"
+      }
+    ],
+    "links": [],
+    "availability": {
+      "ru": "Доступно в приложении Билайна",
+      "en": "Available in the Beeline app"
+    }
+  },
+  {
+    "title": {
+      "ru": "«Бонусный движ»",
+      "en": "Bonusny Dvizh"
+    },
+    "category": "commercial",
+    "client": "Beeline",
+    "status": {
+      "ru": "Активен",
+      "en": "Live"
+    },
+    "image": {
+      "file": "bonus.png",
+      "width": 502,
+      "height": 367,
+      "ratio": "4:3"
+    },
+    "summary": {
+      "ru": "В игре Билайна участники бросают кубики, исследуют лабиринт и находят призы.",
+      "en": "Players roll dice, explore a maze and uncover prizes in this game for Beeline."
+    },
+    "description": {
+      "ru": "Промоигра для Билайна. Участники бросают виртуальные кубики, передвигаются по лабиринту и открывают клетки с призами.",
+      "en": "A promotional game for Beeline. Players roll virtual dice, navigate a maze and uncover prizes on the board."
+    },
+    "role": {
+      "ru": "Сверстал адаптивный интерфейс, реализовал анимации и переходы, проверил работу игры в разных браузерах и на мобильных устройствах. Подключил авторизацию, задания, награды и сохранение прогресса через REST API. Поддерживал игру после запуска.",
+      "en": "I built the responsive interface, animated transitions and tested the game across browsers and mobile devices. I integrated authentication, tasks, rewards and progress tracking via REST APIs and supported the game after launch."
+    },
+    "tags": [
+      "Construct 3",
+      "JavaScript",
+      "HTML5",
+      {
+        "ru": "Промо-игра",
+        "en": "Promo game"
+      },
+      "REST API"
+    ],
+    "links": [
+      {
+        "url": "https://beeline-orange.accelera.ai/",
+        "label": {
+          "ru": "Играть",
+          "en": "Play"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "ru": "«Хит На Грилле»",
+      "en": "Khit na Grille"
+    },
+    "category": "commercial",
+    "client": "Magnit",
+    "status": {
+      "ru": "Завершённый проект",
+      "en": "Completed project"
+    },
+    "image": {
+      "file": "magnit.png",
+      "width": 455,
+      "height": 362
+    },
+    "summary": {
+      "ru": "Игра для «Магнита» с 60 уровнями, ежедневными попытками и розыгрышами призов.",
+      "en": "A game for Magnit with 60 levels, daily attempts and prize draws."
+    },
+    "description": {
+      "ru": "Игровая акция для сети «Магнит». Участники проходили 60 уровней, получали ежедневные попытки и участвовали в розыгрышах призов.",
+      "en": "A promotional game for the Magnit retail chain with 60 levels, daily attempts and prize draws."
+    },
+    "role": {
+      "ru": "Разработал интерфейс и обучение для новых игроков. Реализовал механику разрезания объектов свайпом и анимации. Подключил авторизацию, выдачу наград и сохранение прогресса через API.",
+      "en": "I built the interface and tutorial, implemented swipe-to-slice gameplay and animations, and integrated the APIs for authentication, rewards and progress tracking."
+    },
+    "tags": [
+      "Construct 3",
+      "JavaScript",
+      "HTML5",
+      {
+        "ru": "Промо-игра",
+        "en": "Promo game"
+      },
+      "REST API"
+    ],
+    "links": [
+      {
+        "url": "https://rutube.ru/video/d3f06c8e95c27015a6124a546628708e/",
+        "label": {
+          "ru": "Геймплей",
+          "en": "Gameplay"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "ru": "Ещё одно убийство в «Гнезде Фазана»",
+      "en": "Yet Another Murder at the “Pheasant's Nest”"
+    },
+    "category": "indie",
+    "studio": "CARAVAN GAMES",
+    "status": {
+      "ru": "Релиз",
+      "en": "Released"
+    },
+    "image": {
+      "file": "ommipn.png",
+      "width": 1847,
+      "height": 1007
+    },
+    "summary": {
+      "ru": "Детективная новелла о двойном убийстве в отеле. Действие происходит в 1912 году.",
+      "en": "A detective visual novel about a double murder at a hotel in 1912."
+    },
+    "description": {
+      "ru": "Детективная визуальная новелла с элементами point-and-click по мотивам вселенной Антона Лапенко. Игрок расследует двойное убийство в отеле в 1912 году, допрашивает подозреваемых и решает головоломки. Мы с женой разработали игру в нашей студии CARAVAN GAMES.",
+      "en": "A detective visual novel with point-and-click puzzles set in Anton Lapenko’s fictional universe. Players question suspects and solve puzzles to investigate a double murder in a hotel in 1912. My wife and I made the game together at CARAVAN GAMES."
+    },
+    "role": {
+      "ru": "Работал над геймдизайном и программированием. Написал на Construct 3 интерпретатор, который читает команды из текстовых файлов сценария и выполняет их по ходу игры. Добавил систему логирования для сбора отзывов тестировщиков.",
+      "en": "I worked on game design and programming. I built a custom interpreter in Construct 3 that reads commands from plain-text scripts and executes them as the story unfolds. I also built a logging system to collect feedback from playtesters."
+    },
+    "tags": [
+      "Construct 3",
+      "JavaScript",
+      "HTML5",
+      {
+        "ru": "Геймдизайн",
+        "en": "Game design"
+      },
+      {
+        "ru": "Нарратив",
+        "en": "Narrative"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=6gYLi085zeA",
+        "label": {
+          "ru": "Трейлер",
+          "en": "Trailer"
+        }
+      },
+      {
+        "url": "https://disk.yandex.ru/i/zKdGVli8O089Qg",
+        "label": {
+          "ru": "Дизайн-документ",
+          "en": "Design doc"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Grand Closure",
+    "category": "indie",
+    "studio": "CARAVAN GAMES",
+    "status": {
+      "ru": "Бета",
+      "en": "Beta"
+    },
+    "image": {
+      "file": "gc.png",
+      "width": 1697,
+      "height": 953
+    },
+    "summary": {
+      "ru": "RPG-стратегия студии CARAVAN GAMES. Бета-версию представили на фестивале Ран(DEV)у.",
+      "en": "A strategy RPG from CARAVAN GAMES. We showcased the beta at Ran(DEV)u."
+    },
+    "description": {
+      "ru": "Стратегия с элементами RPG, которую мы с женой разрабатываем в CARAVAN GAMES. В 2023 году представили бета-версию на питчинге сообщества prototype.indie и фестивале цифрового искусства Ран(DEV)у в Санкт-Петербурге.",
+      "en": "A strategy RPG my wife and I are developing at CARAVAN GAMES. In 2023, we presented the beta at a prototype.indie pitch event and the Ran(DEV)u digital arts festival in Saint Petersburg."
+    },
+    "role": {
+      "ru": "Проектирую игровые механики, настраиваю баланс и реализую игровую логику в Construct 3.",
+      "en": "I design the mechanics, balance the game and implement the gameplay in Construct 3."
+    },
+    "tags": [
+      "Construct 3",
+      "JavaScript",
+      "RPG",
+      {
+        "ru": "Стратегия",
+        "en": "Strategy"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://disk.yandex.ru/i/AouJ1E0tv6HVfQ",
+        "label": {
+          "ru": "Геймплей",
+          "en": "Gameplay"
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ufetL10NN-k",
+        "label": {
+          "ru": "Трейлер",
+          "en": "Trailer"
+        }
+      },
+      {
+        "url": "https://disk.yandex.ru/i/iWCNgzzTQWv2pA",
+        "label": {
+          "ru": "Презентация",
+          "en": "Pitch deck"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "ru": "«Счастливый билет»",
+      "en": "“Happy Ticket”"
+    },
+    "category": "indie",
+    "studio": "CARAVAN GAMES",
+    "status": {
+      "ru": "Альфа",
+      "en": "Alpha"
+    },
+    "image": {
+      "file": "happy-ticket.png",
+      "width": 1075,
+      "height": 602
+    },
+    "summary": {
+      "ru": "Экономическая стратегия о железных дорогах. Финалист Большого экономического геймджема.",
+      "en": "A railway management strategy game and a finalist in the Big Economic Game Jam."
+    },
+    "description": {
+      "ru": "Пошаговая экономическая стратегия для подростков. Игрок наследует железнодорожную компанию, строит маршруты, работает с облигациями и реагирует на экономические события. Модель основана на реальных экономических процессах. С этим проектом наша команда «ОбРаз CARAVAN» вышла в финал Большого экономического геймджема.",
+      "en": "A turn-based strategy game for teens based on real economic processes. Players inherit a railway company, build routes, trade bonds and respond to economic events. Our team, ObRaz CARAVAN, reached the finals of the Big Economic Game Jam with this project."
+    },
+    "role": {
+      "ru": "Спроектировал механики, настроил баланс и реализовал игровую логику в Construct 3. Написал серверную часть на Express.js.",
+      "en": "I designed and balanced the mechanics, implemented the gameplay in Construct 3 and built the backend with Express.js."
+    },
+    "tags": [
+      "Construct 3",
+      "JavaScript",
+      "HTML5",
+      {
+        "ru": "Экономическая стратегия",
+        "en": "Economic strategy"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://disk.yandex.ru/i/slidePRptOwzMw",
+        "label": {
+          "ru": "Дизайн-документ",
+          "en": "Design doc"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "ru": "Головоломка «Замок по Лойду»",
+      "en": "“Loyd's Castle” puzzle"
+    },
+    "category": "commercial",
+    "status": {
+      "ru": "Релиз",
+      "en": "Released"
+    },
+    "image": {
+      "file": "puzzle.png",
+      "width": 1680,
+      "height": 927
+    },
+    "summary": {
+      "ru": "Головоломка с шифрованием для корпоративного мероприятия на 100 с лишним человек.",
+      "en": "An encryption puzzle for a company event with over 100 participants."
+    },
+    "description": {
+      "ru": "Головоломка в компьютерной стилистике, которую я разработал на фрилансе для IT-компании. Игру запустили на корпоративном мероприятии, где было больше 100 участников.",
+      "en": "A computer-themed puzzle I built as a freelance project for an IT company. The game went live at a company event with over 100 attendees."
+    },
+    "role": {
+      "ru": "Придумал концепцию и адаптировал механику цепочек и шифрования для аудитории разработчиков. Написал всю игровую логику на Phaser и собрал настольную версию игры.",
+      "en": "I developed the concept and adapted the chaining and encryption mechanics for an audience of software developers. I implemented all gameplay in Phaser and packaged the desktop build."
+    },
+    "tags": [
+      "Phaser",
+      "JavaScript",
+      "HTML5",
+      {
+        "ru": "Головоломка",
+        "en": "Puzzle"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://disk.yandex.ru/i/y7kS_67UYFxNQA",
+        "label": {
+          "ru": "Геймплей",
+          "en": "Gameplay"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "ru": "Головоломка «Параллелепипед»",
+      "en": "“Parallelepiped” puzzle"
+    },
+    "category": "personal",
+    "status": {
+      "ru": "Релиз",
+      "en": "Released"
+    },
+    "image": {
+      "file": "parallelepiped.png",
+      "width": 1170,
+      "height": 737
+    },
+    "summary": {
+      "ru": "3D-головоломка. Нужно перекатить блок по платформам, не уронив его.",
+      "en": "A 3D puzzle about rolling a block across platforms without falling off."
+    },
+    "description": {
+      "ru": "Трёхмерная головоломка по мотивам Bloxorz. Игрок перекатывает блок с грани на грань и следит за тем, чтобы он не упал с платформы.",
+      "en": "A 3D puzzle inspired by Bloxorz. Players roll a block from one face to the next while keeping it from falling off the platform."
+    },
+    "role": {
+      "ru": "Разработал концепцию и механику головоломки, написал документацию. На Three.js реализовал перемещение и вращение блока, физику падения и проверку столкновений с платформами с помощью Raycaster и Box3.",
+      "en": "I designed and documented the puzzle mechanics. In Three.js, I implemented block movement, rotation and falling physics, and used Raycaster and Box3 to detect collisions with platforms."
+    },
+    "tags": [
+      "Three.js",
+      "JavaScript",
+      "HTML5",
+      {
+        "ru": "Головоломка",
+        "en": "Puzzle"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://disk.yandex.ru/i/HYMZ-9dp-brn4g",
+        "label": {
+          "ru": "Геймплей",
+          "en": "Gameplay"
+        }
+      }
+    ]
+  }
+]

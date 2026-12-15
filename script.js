@@ -122,6 +122,47 @@ function savePreference(key, value) {
   });
 })();
 
+// ============ КОПИРОВАНИЕ КОНТАКТОВ ============
+(function () {
+  const status = document.querySelector('.copy-status');
+  let timeout;
+
+  function notify(ru, en) {
+    clearTimeout(timeout);
+    status.textContent = document.documentElement.lang === 'en' ? en : ru;
+    timeout = setTimeout(function () { status.textContent = ''; }, 3000);
+  }
+
+  const links = document.querySelectorAll('.hero__links a[href^="mailto:"], .hero__links a[href^="tel:"], .contact-row a');
+  links.forEach(function (link) {
+    const value = link.getAttribute('href').split(':')[1];
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'copy-button';
+    button.innerHTML = `
+      <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+        <rect x="8" y="8" width="13" height="13" rx="2"/>
+        <path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/>
+      </svg>`;
+    const label = document.createElement('span');
+    label.className = 'visually-hidden';
+    label.textContent = 'Скопировать ' + value;
+    label.dataset.en = 'Copy ' + value;
+    button.appendChild(label);
+    link.after(button);
+
+    button.addEventListener('click', async function () {
+      try {
+        await navigator.clipboard.writeText(value);
+        notify('Скопировано', 'Copied');
+      } catch {
+        window.getSelection()?.selectAllChildren(link);
+        notify('Скопируйте выделенный текст вручную', 'Copy the selected text manually');
+      }
+    });
+  });
+})();
+
 // ============ ПЕРЕКЛЮЧАТЕЛЬ ЯЗЫКА (RU / EN) ============
 (function () {
   const root = document.documentElement;
@@ -148,12 +189,12 @@ function savePreference(key, value) {
 
   // сохраняем исходный русский вариант каждого элемента один раз
   nodes.forEach(function (el) {
-    el.dataset.ru = el.innerHTML;
+    el.dataset.ru = el.textContent;
   });
 
   function setLang(lang) {
     nodes.forEach(function (el) {
-      el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.ru;
+      el.textContent = lang === 'en' ? el.dataset.en : el.dataset.ru;
     });
     root.setAttribute('lang', lang);
     cv.href = lang === 'en' ? 'assets/files/cv-en.pdf' : 'assets/files/cv.pdf';
