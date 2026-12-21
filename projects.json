@@ -203,7 +203,7 @@
       "en": "Yet Another Murder at the “Pheasant's Nest”"
     },
     "category": "indie",
-    "studio": "CARAVAN GAMES",
+    "studio": "ObRaz CARAVAN",
     "status": {
       "ru": "Релиз",
       "en": "Released"
@@ -218,8 +218,8 @@
       "en": "A detective visual novel about a double murder at a hotel in 1912."
     },
     "description": {
-      "ru": "Детективная визуальная новелла с элементами point-and-click по мотивам вселенной Антона Лапенко. Игрок расследует двойное убийство в отеле в 1912 году, допрашивает подозреваемых и решает головоломки. Мы с женой разработали игру в нашей студии CARAVAN GAMES.",
-      "en": "A detective visual novel with point-and-click puzzles set in Anton Lapenko’s fictional universe. Players question suspects and solve puzzles to investigate a double murder in a hotel in 1912. My wife and I made the game together at CARAVAN GAMES."
+      "ru": "Детективная визуальная новелла с элементами point-and-click по мотивам вселенной Антона Лапенко. Игрок расследует двойное убийство в отеле в 1912 году, допрашивает подозреваемых и решает головоломки. Мы с женой разработали игру в нашей студии ОбРаз CARAVAN.",
+      "en": "A detective visual novel with point-and-click puzzles set in Anton Lapenko’s fictional universe. Players question suspects and solve puzzles to investigate a double murder in a hotel in 1912. My wife and I made the game together at ObRaz CARAVAN."
     },
     "role": {
       "ru": "Работал над геймдизайном и программированием. Написал на Construct 3 интерпретатор, который читает команды из текстовых файлов сценария и выполняет их по ходу игры. Добавил систему логирования для сбора отзывов тестировщиков.",
@@ -258,7 +258,7 @@
   {
     "title": "Grand Closure",
     "category": "indie",
-    "studio": "CARAVAN GAMES",
+    "studio": "ObRaz CARAVAN",
     "status": {
       "ru": "Бета",
       "en": "Beta"
@@ -269,12 +269,12 @@
       "height": 953
     },
     "summary": {
-      "ru": "RPG-стратегия студии CARAVAN GAMES. Бета-версию представили на фестивале Ран(DEV)у.",
-      "en": "A strategy RPG from CARAVAN GAMES. We showcased the beta at Ran(DEV)u."
+      "ru": "RPG-стратегия студии ОбРаз CARAVAN. Бета-версию представили на фестивале Ран(DEV)у.",
+      "en": "A strategy RPG from ObRaz CARAVAN. We showcased the beta at Ran(DEV)u."
     },
     "description": {
-      "ru": "Стратегия с элементами RPG, которую мы с женой разрабатываем в CARAVAN GAMES. В 2023 году представили бета-версию на питчинге сообщества prototype.indie и фестивале цифрового искусства Ран(DEV)у в Санкт-Петербурге.",
-      "en": "A strategy RPG my wife and I are developing at CARAVAN GAMES. In 2023, we presented the beta at a prototype.indie pitch event and the Ran(DEV)u digital arts festival in Saint Petersburg."
+      "ru": "Стратегия с элементами RPG, которую мы с женой разрабатываем в ОбРаз CARAVAN. В 2023 году представили бета-версию на питчинге сообщества prototype.indie и фестивале цифрового искусства Ран(DEV)у в Санкт-Петербурге.",
+      "en": "A strategy RPG my wife and I are developing at ObRaz CARAVAN. In 2023, we presented the beta at a prototype.indie pitch event and the Ran(DEV)u digital arts festival in Saint Petersburg."
     },
     "role": {
       "ru": "Проектирую игровые механики, настраиваю баланс и реализую игровую логику в Construct 3.",
@@ -319,7 +319,7 @@
       "en": "“Happy Ticket”"
     },
     "category": "indie",
-    "studio": "CARAVAN GAMES",
+    "studio": "ObRaz CARAVAN",
     "status": {
       "ru": "Альфа",
       "en": "Alpha"

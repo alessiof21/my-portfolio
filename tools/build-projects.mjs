@@ -77,7 +77,7 @@ function countLabel(n, forms, en) {
 
 const total = projects.length;
 const branded = projects.filter(p => ['Beeline', 'Magnit'].includes(p.client)).length;
-const indie = projects.filter(p => p.studio === 'CARAVAN GAMES').length;
+const indie = projects.filter(p => p.studio === 'ObRaz CARAVAN').length;
 const highlight = projects.find(p => p.highlight)?.highlight;
 const featured = highlight
   ? `\n          <li><strong>${escape(String(highlight.value))}</strong> ${label('span', highlight.label)}</li>`
@@ -85,7 +85,7 @@ const featured = highlight
 const stats = `        <ul class="portfolio__stats">
           ${countLabel(total, {one:'проект в подборке', few:'проекта в подборке', many:'проектов в подборке'}, total === 1 ? 'featured project' : 'featured projects')}
           ${countLabel(branded, {one:'игра для Билайна и Магнита', few:'игры для Билайна и Магнита', many:'игр для Билайна и Магнита'}, (branded === 1 ? 'game' : 'games') + ' for Beeline and Magnit')}${featured}
-          ${countLabel(indie, {one:'инди-игра CARAVAN GAMES', few:'инди-игры CARAVAN GAMES', many:'инди-игр CARAVAN GAMES'}, (indie === 1 ? 'indie game' : 'indie games') + ' with CARAVAN GAMES')}
+          ${countLabel(indie, {one:'инди-игра ОбРаз CARAVAN', few:'инди-игры ОбРаз CARAVAN', many:'инди-игр ОбРаз CARAVAN'}, (indie === 1 ? 'indie game' : 'indie games') + ' by ObRaz CARAVAN')}
         </ul>`;
 
 const cards = projects.map((project, index) => {

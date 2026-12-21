@@ -168,6 +168,7 @@ function savePreference(key, value) {
   const root = document.documentElement;
   const toggle = document.getElementById('langToggle');
   const cv = document.getElementById('cvDownload');
+  const studio = document.querySelector('.hero__studio');
   const nodes = document.querySelectorAll('[data-en]');
 
   const TITLES = {
@@ -197,6 +198,7 @@ function savePreference(key, value) {
       el.textContent = lang === 'en' ? el.dataset.en : el.dataset.ru;
     });
     root.setAttribute('lang', lang);
+    studio.href = lang === 'en' ? 'https://obraz-caravan.com/en/' : 'https://obraz-caravan.com/';
     cv.href = lang === 'en' ? 'assets/files/cv-en.pdf' : 'assets/files/cv.pdf';
     cv.download = 'Alexey_Fedorenko_CV_' + lang.toUpperCase() + '.pdf';
     toggle.setAttribute('aria-label', lang === 'en' ? 'Switch to Russian' : 'Переключить на английский');

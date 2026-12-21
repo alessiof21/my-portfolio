@@ -227,6 +227,14 @@ ul { list-style: none; }
 .hero__role { color: var(--accent); font-weight: 600; font-size: 1.1rem; margin-bottom: 16px; }
 .hero__lead { color: var(--text-soft); max-width: 62ch; margin-bottom: 24px; }
 .hero__lead p + p { margin-top: 12px; }
+.hero__studio {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.hero__studio:hover { text-decoration-thickness: 2px; }
 .hero__location { font-size: 0.9rem; font-weight: 500; }
 
 .hero__quick { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }

@@ -64,7 +64,7 @@
     </section>
     <section>
       <h2 data-en="Indie and freelance projects">Инди-проекты и фриланс</h2>
-      <p><strong>CARAVAN GAMES.</strong>
+      <p><strong><a id="studio" href="https://obraz-caravan.com/" data-en="ObRaz CARAVAN">ОбРаз CARAVAN</a>.</strong>
         <span data-en="For our detective visual novel Yet Another Murder at the Pheasant’s Nest, I built a script interpreter in Construct 3 and a logging system for playtest feedback. I design and balance mechanics for the strategy RPG Grand Closure.">Для детективной новеллы «Ещё одно убийство в „Гнезде Фазана“» написал интерпретатор сценариев на Construct 3 и систему логирования для тестирования. В RPG-стратегии Grand Closure проектирую механики и настраиваю баланс.</span></p>
       <p><strong data-en="Happy Ticket.">«Счастливый билет».</strong>
         <span data-en="Designed and balanced a railway strategy game, implemented gameplay in Construct 3 and built the backend in Express.js. Our team reached the finals of the Big Economic Game Jam.">Спроектировал механики экономической стратегии, реализовал их на Construct 3 и написал серверную часть на Express.js. Наша команда вышла в финал Большого экономического геймджема.</span></p>
@@ -92,6 +92,7 @@
   <script>
     if (new URLSearchParams(location.search).get('lang') === 'en') {
       document.documentElement.lang = 'en';
+      document.getElementById('studio').href = 'https://obraz-caravan.com/en/';
       document.title = 'Alexey Fedorenko — HTML5 Game Developer and Game Designer';
       document.querySelectorAll('[data-en]').forEach(el => el.textContent = el.dataset.en);
     }
